@@ -1,0 +1,14 @@
+@page
+@model RuntimeModel
+@{
+    ViewData["Title"] = "Runtime";
+}
+
+<h1>Runtime info</h1>
+<table class="table">
+    <tr><th>Framework</th><td>@Model.Framework</td></tr>
+    <tr><th>OS</th><td>@Model.OS</td></tr>
+    <tr><th>Architecture</th><td>@Model.Architecture</td></tr>
+    <tr><th>Machine</th><td>@Model.Machine</td></tr>
+    <tr><th>Server time (UTC)</th><td>@Model.ServerTime.ToString("u")</td></tr>
+</table>

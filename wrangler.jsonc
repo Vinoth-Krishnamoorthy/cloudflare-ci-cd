@@ -1,0 +1,27 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dotnet-container-app",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-02",
+  "containers": [
+    {
+      "class_name": "DotnetContainer",
+      "image": "./Dockerfile",
+      "max_instances": 3
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "class_name": "DotnetContainer",
+        "name": "DOTNET_CONTAINER"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "new_sqlite_classes": ["DotnetContainer"],
+      "tag": "v1"
+    }
+  ]
+}

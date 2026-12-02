@@ -1,0 +1,29 @@
+# Node
+node_modules/
+npm-debug.log*
+*.tsbuildinfo
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# .NET build output
+**/bin/
+**/obj/
+*.user
+*.suo
+*.log
+TestResults/
+publish/
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

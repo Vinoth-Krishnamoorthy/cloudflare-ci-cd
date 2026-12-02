@@ -1,0 +1,24 @@
+@page
+@model ContactModel
+@{
+    ViewData["Title"] = "Contact";
+}
+
+<h1>Contact</h1>
+
+@if (Model.Submitted)
+{
+    <div class="alert">Thanks, @Model.Name! Your message was received (it is not stored).</div>
+}
+
+<form method="post" class="form">
+    <label for="Name">Name</label>
+    <input asp-for="Name" />
+    <span asp-validation-for="Name" class="error"></span>
+
+    <label for="Message">Message</label>
+    <textarea asp-for="Message" rows="4"></textarea>
+    <span asp-validation-for="Message" class="error"></span>
+
+    <button type="submit" class="btn">Send</button>
+</form>
